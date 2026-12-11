@@ -5,11 +5,17 @@ Practical exercises for learning SQL Server through retail reporting. The exampl
 ## Start here
 
 1. Open a SQL Server 2016 or later connection in SQL Server Management Studio (SSMS) or use `sqlcmd`.
-2. Run [setup-retail-sales.sql](01-SQL-Fundamentals/setup-retail-sales.sql) once. It creates `RetailSalesTraining` and seeds `dbo.SaleLine`. The setup requires permission to create a database and leaves an existing training table intact.
-3. Read the [Day 1 lesson](01-SQL-Fundamentals/Day-01.md) and run the [worked examples](01-SQL-Fundamentals/Day-01-examples.sql).
-4. Try the [practice exercises](01-SQL-Fundamentals/Day-01-exercises.md), then check the [separate solutions](01-SQL-Fundamentals/Day-01-solutions.sql).
+2. Run [setup.sql](01-SQL-Fundamentals/setup.sql) once. It creates `RetailSalesTraining` and seeds `dbo.SaleLine` and the separate `dbo.OrderPractice` fixture. Database creation requires permission. Re-running setup leaves existing tables intact.
+3. Read the [Day 1 lesson](01-SQL-Fundamentals/Day-01.md) and run the [worked examples](01-SQL-Fundamentals/examples.sql).
+4. Try the [practice exercises](01-SQL-Fundamentals/practice_questions.md), then check the [separate solutions](01-SQL-Fundamentals/solutions.sql).
 
 Run scripts in order against a SQL Server instance. With `sqlcmd`, use `-i` to point to a script and `-b` to return a nonzero exit code for SQL errors. In SSMS, open each SQL file and select **Execute**.
+
+## Day 1 · 11 December 2026
+
+[Day 1 index](01-SQL-Fundamentals/) · [Retail case study](01-SQL-Fundamentals/business_case_study.md) · [Interview questions](01-SQL-Fundamentals/interview_questions.md) · [Speaking practice](01-SQL-Fundamentals/speaking_practice.md) · [Progress log](01-SQL-Fundamentals/daily_progress.md)
+
+Day 1 has 15 practice questions, separate solutions, and 15 interview questions. The progress log records personal completion only after a submission or completion is confirmed.
 
 ## Learning path
 
