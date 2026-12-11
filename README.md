@@ -1,34 +1,56 @@
 # SQL for Data Analytics
 
-Practical exercises for learning SQL Server through retail reporting. The examples use T-SQL and a small fictional dataset priced in euro. Each row represents one product line on a sale.
+I’m Lokesh Gajendran, a Dublin-based data analyst. I use this repository to practise SQL Server, document the queries I work through, and explain what the results mean for a business. The retail data is fictional and priced in euro.
 
-## Start here
+## Learning journal
 
-1. Open a SQL Server 2016 or later connection in SQL Server Management Studio (SSMS) or use `sqlcmd`.
-2. Run [setup.sql](01-SQL-Fundamentals/setup.sql) once. It creates `RetailSalesTraining` and seeds `dbo.SaleLine` and the separate `dbo.OrderPractice` fixture. Database creation requires permission. Re-running setup leaves existing tables intact.
-3. Read the [Day 1 lesson](01-SQL-Fundamentals/Day-01.md) and run the [worked examples](01-SQL-Fundamentals/examples.sql).
-4. Try the [practice exercises](01-SQL-Fundamentals/practice_questions.md), then check the [separate solutions](01-SQL-Fundamentals/solutions.sql).
+**Day 1 — SQL Fundamentals | Completed**
 
-Run scripts in order against a SQL Server instance. With `sqlcmd`, use `-i` to point to a script and `-b` to return a nonzero exit code for SQL errors. In SSMS, open each SQL file and select **Execute**.
+Today I worked through SQL fundamentals using a retail sales dataset. In guided practice, I wrote queries to select columns, list unique categories and filter sales by city and quantity. The remaining worked examples and solutions cover sorting, date ranges, text matching, aggregation and missing values. The walkthrough helped me connect each clause to a reporting question.
 
-## Day 1 · 11 December 2026
+### Progress
 
-[Day 1 index](01-SQL-Fundamentals/) · [Retail case study](01-SQL-Fundamentals/business_case_study.md) · [Interview questions](01-SQL-Fundamentals/interview_questions.md) · [Speaking practice](01-SQL-Fundamentals/speaking_practice.md) · [Progress log](01-SQL-Fundamentals/daily_progress.md)
+| Area | Status | Evidence |
+| --- | --- | --- |
+| Day 1 guided materials | **100% complete** | [Lesson and setup](01-SQL-Fundamentals/) |
+| Practical exercises | 15 worked solutions with AI assistance, plus seven learner-submitted queries verified in guided practice | [Exercises](01-SQL-Fundamentals/practice_questions.md) · [Solutions](01-SQL-Fundamentals/solutions.sql) |
+| SQL Server Express | 32 supplied queries tested | [Actual query outputs](01-SQL-Fundamentals/verified_outputs.md) |
+| Retail analysis | Complete | [Business case study](01-SQL-Fundamentals/business_case_study.md) |
+| Interview preparation | 15 questions with spoken answers and follow-ups | [Interview questions](01-SQL-Fundamentals/interview_questions.md) · [Speaking practice](01-SQL-Fundamentals/speaking_practice.md) |
+| Independent assessment | Awaiting submission and review | [10-question assessment](01-SQL-Fundamentals/final_assessment.md) · [Progress log](01-SQL-Fundamentals/daily_progress.md) |
 
-Day 1 has 15 practice questions, separate solutions, and 15 interview questions. The progress log records personal completion only after a submission or completion is confirmed.
+### What the retail queries showed
+
+The main sample contained **12 sale lines, 26 units and €1,997.10 in gross sales**. Cork led by location at **€915.00**. Furniture led by revenue at **€790.30**, while Accessories sold the most units (**12**). The split matters because the category selling the most units can bring in less revenue. I’d check margins and compare several full periods before making a stock recommendation.
+
+### What I’m taking into Day 2
+
+- I’ll decide what each row in the result represents before choosing a count, total or average.
+- I’ll use `WHERE` to decide which rows go into a total and `HAVING` to decide which groups appear in the report.
+- I’ll check whether a table contains order IDs before calculating average order value. In Day 1 that metric uses a separate practice table with order IDs.
+
+Next I’ll practise `INNER JOIN` and `LEFT JOIN`, check whether a join key is unique, and compare row counts before and after a join. My goal is to explain why an unmatched product may disappear from one report and stay visible in another.
+
+## Run the Day 1 materials
+
+1. Connect to SQL Server 2016 or later using SSMS or `sqlcmd`.
+2. Run [setup.sql](01-SQL-Fundamentals/setup.sql). It creates `RetailSalesTraining` if needed and leaves existing training tables intact.
+3. Read the [fundamentals lesson](01-SQL-Fundamentals/Day-01.md), run the [examples](01-SQL-Fundamentals/examples.sql), then compare the results with the [output log](01-SQL-Fundamentals/verified_outputs.md).
+
+With `sqlcmd`, use `-i` to pass a SQL file and `-b` to return a nonzero exit code when a SQL error occurs.
 
 ## Learning path
 
 | Section | Status |
 | --- | --- |
-| [SQL Fundamentals](01-SQL-Fundamentals/) | Day 1 materials available |
-| [Joins](02-Joins/) | Planned |
-| [Aggregations](03-Aggregations/) | Planned |
-| [Subqueries](04-Subqueries/) | Planned |
-| [Common Table Expressions](05-CTEs/) | Planned |
-| [Window Functions](06-Window-Functions/) | Planned |
-| [Data Cleaning](07-Data-Cleaning/) | Planned |
-| [Business Case Studies](08-Business-Case-Studies/) | Planned |
-| [Interview Questions](09-Interview-Questions/) | Planned |
+| [01 · SQL Fundamentals](01-SQL-Fundamentals/) | Guided walkthrough complete |
+| [02 · Joins](02-Joins/) | Next |
+| [03 · Aggregations](03-Aggregations/) | Planned |
+| [04 · Subqueries](04-Subqueries/) | Planned |
+| [05 · Common Table Expressions](05-CTEs/) | Planned |
+| [06 · Window Functions](06-Window-Functions/) | Planned |
+| [07 · Data Cleaning](07-Data-Cleaning/) | Planned |
+| [08 · Business Case Studies](08-Business-Case-Studies/) | Planned |
+| [09 · Interview Questions](09-Interview-Questions/) | Planned |
 
 **Lokesh Gajendran** · [LinkedIn](https://www.linkedin.com/in/lokesh-gajendran/) · [Portfolio](https://lokeshgajendran28-ship-it.github.io/)
