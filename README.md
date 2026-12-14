@@ -31,6 +31,20 @@ The main sample contained **12 sale lines, 26 units and €1,997.10 in gross sal
 
 Next I’ll practise `INNER JOIN` and `LEFT JOIN`, check whether a join key is unique, and compare row counts before and after a join. My goal is to explain why an unmatched product may disappear from one report and stay visible in another.
 
+## Day 2 · SQL Joins
+
+**Day 2 — SQL Joins | Completed (guided materials and validated exercises)**
+
+I use a six-table retail database to practise joins, trace order lines and keep unmatched records visible when the report calls for them. The 20 AI-assisted worked exercises, 12 lesson examples and four case study queries were checked against expected results on SQL Server Express after two setup runs.
+
+The November case study shows four completed orders, 11 units and €252.00 in sales. It also flags a pending order with no line details for an operations review.
+
+[Day 2 lesson and setup](02-SQL-Joins/) · [SQL Server Express results](02-SQL-Joins/verified_outputs.md) · [Retail case study](02-SQL-Joins/business_case_study.md)
+
+**Day 3 — Subqueries and CTEs | Upcoming**
+
+[Learning objectives](02-SQL-Joins/Day-02.md#what-im-taking-into-day-3) · [Progress tracker and independent assessment status](daily_progress.md)
+
 ## Run the Day 1 materials
 
 1. Connect to SQL Server 2016 or later using SSMS or `sqlcmd`.
@@ -44,10 +58,10 @@ With `sqlcmd`, use `-i` to pass a SQL file and `-b` to return a nonzero exit cod
 | Section | Status |
 | --- | --- |
 | [01 · SQL Fundamentals](01-SQL-Fundamentals/) | Guided walkthrough complete |
-| [02 · Joins](02-Joins/) | Next |
+| [02 · SQL Joins](02-SQL-Joins/) | Guided materials and exercises validated |
 | [03 · Aggregations](03-Aggregations/) | Planned |
-| [04 · Subqueries](04-Subqueries/) | Planned |
-| [05 · Common Table Expressions](05-CTEs/) | Planned |
+| [04 · Subqueries](04-Subqueries/) | Upcoming with Day 3 |
+| [05 · Common Table Expressions](05-CTEs/) | Upcoming with Day 3 |
 | [06 · Window Functions](06-Window-Functions/) | Planned |
 | [07 · Data Cleaning](07-Data-Cleaning/) | Planned |
 | [08 · Business Case Studies](08-Business-Case-Studies/) | Planned |
