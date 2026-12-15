@@ -45,6 +45,17 @@ The November case study shows four completed orders, 11 units and €252.00 in s
 
 [Learning objectives](02-SQL-Joins/Day-02.md#what-im-taking-into-day-3) · [Progress tracker and independent assessment status](daily_progress.md)
 
+## Day 4 · SQL Window Functions
+
+**Completed (guided materials and validated exercises)**
+
+I use a year of retail receipts to compare regional performance, investigate duplicate imports and track month-over-month revenue. SQL Server Express executed 10 lesson examples, 30 worked exercises and four case study queries. The edge-case assertions passed after setup ran twice. The independent assessment is awaiting submission and review.
+
+The clean feed contains 630 receipts and €40,592 in revenue. November revenue rose 105.80% from October, with Home Office accounting for 68.60% of the increase.
+
+[Day 4 lesson and setup](04-Window-Functions/) · [SQL Server Express results](04-Window-Functions/verified_outputs.md) · [Retail case study](04-Window-Functions/business_case_study.md)
+
+
 ## Run the Day 1 materials
 
 1. Connect to SQL Server 2016 or later using SSMS or `sqlcmd`.
@@ -62,7 +73,7 @@ With `sqlcmd`, use `-i` to pass a SQL file and `-b` to return a nonzero exit cod
 | [03 · Aggregations](03-Aggregations/) | Planned |
 | [04 · Subqueries](04-Subqueries/) | Upcoming with Day 3 |
 | [05 · Common Table Expressions](05-CTEs/) | Upcoming with Day 3 |
-| [06 · Window Functions](06-Window-Functions/) | Planned |
+| [Window Functions · Day 4](04-Window-Functions/) | Guided materials and exercises validated |
 | [07 · Data Cleaning](07-Data-Cleaning/) | Planned |
 | [08 · Business Case Studies](08-Business-Case-Studies/) | Planned |
 | [09 · Interview Questions](09-Interview-Questions/) | Planned |
