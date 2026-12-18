@@ -45,11 +45,11 @@ The November case study shows four completed orders, 11 units and €252.00 in s
 
 **Completed (guided materials and validated exercises)**
 
-The retail scorecard combines grouped counts, conditional KPIs, calendar-based revenue and subtotals. SQL Server Express ran 16 lesson examples, 30 worked solutions, seven case study reports and two assertion batches. The independent assessment and speaking practice are pending learner completion.
+On 18 December 2026, the guided exercises were revalidated on SQL Server Express. The retail scorecard combines grouped counts, conditional KPIs, calendar-based revenue and subtotals. SQL Server Express ran 16 lesson examples, 30 worked solutions, seven case study reports and two assertion batches. The independent assessment and speaking practice are pending learner completion.
 
 The January–May sample contains 12 orders and seven completions. Completed revenue reconciles to €655.00, with an overall AOV of €93.57. April leads at €290.00.
 
-[Day 3 lesson and setup](03-Aggregations/) · [SQL Server Express results](03-Aggregations/verified_outputs.md) · [Retail case study](03-Aggregations/business_case_study.md) · [Progress tracker](daily_progress.md)
+[Day 3 lesson and setup](03-Aggregations/) · [SQL Server Express results](03-Aggregations/verified_outputs.md) · [Retail case study](03-Aggregations/business_case_study.md) · [18 December 2026 learning journal](03-Aggregations/learning_journal_2026-12-18.md) · [Progress tracker](daily_progress.md)
 
 ## Day 4 · SQL Window Functions
 

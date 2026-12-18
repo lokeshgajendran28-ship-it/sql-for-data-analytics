@@ -2,6 +2,8 @@
 
 Build a retail scorecard in SQL Server Express. The lesson starts with simple counts and totals, then moves through grouping, conditional KPIs, monthly reporting and subtotals.
 
+[18 December 2026 learning journal](learning_journal_2026-12-18.md)
+
 ## Run the module
 
 1. Open a SQL Server Express session in SSMS and run [setup.sql](setup.sql). Keep the same query window and connection for the remaining scripts. Setup resets only this module's local temporary tables.
