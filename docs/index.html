@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Run SQL on fictional Irish retail data and practise analytics, interviews and KPI reporting.">
+  <meta name="color-scheme" content="dark light">
+  <title>SQL Learning Lab | Lokesh Gajendran</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">Skip to SQL workbench</a>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">&gt;_</span> SQL Learning Lab</a>
+    <nav aria-label="Lab navigation">
+      <a href="#workbench">Workbench</a><a href="#practice">Practice</a><a href="#interview">Interview</a>
+    </nav>
+    <button id="theme" type="button" class="quiet">Light mode</button>
+  </header>
+  <main id="top">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> RETAIL ANALYTICS LAB</p>
+        <h1 id="title">From SQL query<br>to business insight.</h1>
+        <p>Explore orders, revenue and customer activity for Harbour Home &amp; Trail, a fictional Irish retailer. Write a query and run it against the sample data in your browser.</p>
+        <a class="primary" href="#workbench">Open the workbench <span aria-hidden="true">↓</span></a>
+      </div>
+      <section class="panel snapshot" aria-labelledby="snapshot-title">
+        <div class="section-top">
+          <div><p class="eyebrow">HARBOUR HOME &amp; TRAIL</p><h2 id="snapshot-title">Retail snapshot</h2></div>
+          <label class="sr-only" for="metric">Chart metric</label>
+          <select id="metric">
+            <option value="revenue">Revenue</option><option value="orders">Orders</option>
+            <option value="completed">Completed</option><option value="aov">AOV</option>
+          </select>
+        </div>
+        <div class="kpis" id="kpis" aria-label="Whole-period KPIs"></div>
+        <div id="chart" class="chart" aria-label="Monthly KPI chart"></div>
+        <p id="chart-detail" class="chart-detail" aria-live="polite">Loading the January–May 2026 dataset…</p>
+      </section>
+    </section>
+
+    <section id="workbench" aria-labelledby="workbench-title">
+      <div class="section-top section-heading">
+        <div><p class="eyebrow">QUERY WORKBENCH</p><h2 id="workbench-title">Explore the data</h2></div>
+        <span class="engine"><span class="signal" aria-hidden="true"></span> SQLite in browser</span>
+      </div>
+      <div class="workbench">
+        <aside class="panel sidebar">
+          <label for="topics">SQL topic</label>
+          <select id="topics"></select>
+          <p id="topic-detail"></p>
+          <details open>
+            <summary>Dataset schema</summary>
+            <dl class="schema">
+              <dt>orders</dt><dd>order_id, order_date, customer_id, region, status</dd>
+              <dt>products</dt><dd>product_id, product_name, category</dd>
+              <dt>imports</dt><dd>import_id, line_id, order_id, product_id, qty, unit_price_cents, discount_cents</dd>
+              <dt>sales</dt><dd>line_id, order_id, product_id, product_name, category, qty, discount, net</dd>
+              <dt>order_facts</dt><dd>order_id, order_date, month_start, customer_id, region, status, line_count, order_net</dd>
+              <dt>months</dt><dd>month_start</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>SQLite and SQL Server</summary>
+            <p>This lab uses SQLite with sql.js. Use <code>LIMIT</code> and <code>date(..., 'start of month')</code> here. SQL Server uses <code>TOP</code> and supports <code>DATEFROMPARTS</code>, <code>ROLLUP</code> and <code>GROUPING SETS</code>. Run those examples in SQL Server Express.</p>
+            <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/03-Aggregations">Day 3 T-SQL module ↗</a>
+          </details>
+        </aside>
+        <div class="workspace">
+          <section class="panel editor-panel" aria-label="SQL editor">
+            <div class="panel-bar"><label for="editor">query.sql</label><span>Ctrl / ⌘ + Enter to run</span></div>
+            <div class="editor-wrap">
+              <pre id="highlight" aria-hidden="true"></pre>
+              <textarea id="editor" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" aria-describedby="editor-note"></textarea>
+            </div>
+            <div class="toolbar">
+              <button type="button" id="run" class="primary">Run query <span aria-hidden="true">▶</span></button>
+              <button type="button" id="reset" class="quiet">Reset</button>
+              <p id="editor-note">Each run starts with a fresh copy of the sample data.</p>
+            </div>
+          </section>
+          <section class="panel results-panel" aria-labelledby="result-title">
+            <div class="panel-bar"><h3 id="result-title">Query results</h3><span id="query-status" role="status">Starting SQLite…</span></div>
+            <div id="results"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-title">
+      <div class="section-top section-heading">
+        <div><p class="eyebrow">PRACTICE</p><h2 id="practice-title">SQL challenges</h2></div>
+        <span id="progress-label" aria-live="polite">0 of 6 solved</span>
+      </div>
+      <progress id="progress" max="6" value="0" aria-label="Browser challenges solved"></progress>
+      <div id="challenges" class="challenge-grid"></div>
+      <div class="panel challenge-detail" id="challenge-detail" hidden>
+        <h3 id="challenge-title"></h3>
+        <p id="challenge-prompt"></p>
+        <div class="button-row">
+          <button type="button" id="challenge-start" class="primary">Open in editor</button>
+          <button type="button" id="reveal" class="quiet" aria-expanded="false" aria-controls="answer">Reveal answer</button>
+        </div>
+        <pre id="answer" hidden></pre>
+      </div>
+    </section>
+
+    <section id="interview" aria-labelledby="interview-title">
+      <div class="section-heading"><p class="eyebrow">INTERVIEW PREP</p><h2 id="interview-title">Explain your SQL</h2></div>
+      <div class="study-grid">
+        <section class="panel study-card" aria-labelledby="flash-title">
+          <div class="section-top"><h3 id="flash-title">Flashcards</h3><span id="flash-count"></span></div>
+          <p id="flash-question"></p>
+          <p id="flash-answer" hidden></p>
+          <div class="button-row">
+            <button type="button" class="quiet" id="flash-prev">Previous</button>
+            <button type="button" class="quiet" id="flash-reveal" aria-expanded="false" aria-controls="flash-answer">Show answer</button>
+            <button type="button" class="quiet" id="flash-next">Next</button>
+          </div>
+        </section>
+        <section class="panel study-card" aria-labelledby="quiz-title">
+          <div class="section-top"><h3 id="quiz-title">Knowledge check</h3><span id="quiz-score" aria-live="polite"></span></div>
+          <form id="quiz">
+            <fieldset id="quiz-options"><legend id="quiz-question"></legend></fieldset>
+            <div class="button-row">
+              <button type="submit" class="primary" id="quiz-submit">Check answer</button>
+              <button type="button" class="quiet" id="quiz-reset">Restart quiz</button>
+            </div>
+          </form>
+          <p id="quiz-feedback" role="status"></p>
+        </section>
+      </div>
+      <p class="muted" id="storage-note">Challenge and quiz progress is stored in this browser. The repository’s independent assessments have their own tracker.</p>
+    </section>
+  </main>
+  <footer>
+    <span>SQL for Data Analytics · Lokesh Gajendran</span>
+    <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics">View the GitHub repository ↗</a>
+  </footer>
+</body>
+</html>

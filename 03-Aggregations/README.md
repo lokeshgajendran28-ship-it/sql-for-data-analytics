@@ -2,7 +2,7 @@
 
 Build a retail scorecard in SQL Server Express. The lesson starts with simple counts and totals, then moves through grouping, conditional KPIs, monthly reporting and subtotals.
 
-[18 December 2026 learning journal](learning_journal_2026-12-18.md)
+[18 December 2026 learning journal](learning_journal_2026-12-18.md) · [Open the SQLite practice lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/)
 
 ## Run the module
 

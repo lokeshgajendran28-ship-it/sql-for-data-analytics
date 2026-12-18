@@ -56,3 +56,7 @@ Home contributed **€350.00**, compared with **€305.00** for Outdoors. Shelf 
 SQL Server Express build **17.0.1000.7** ran **55 labelled batches** after two setup runs in one session. All 16 examples, 30 worked solutions and seven reports matched the saved output baseline. Both assertion batches passed. The line and order totals reconciled to **€655.00**. The feed contained one replay, one pending order without detail and one completed order without a customer ID or region. [Reconciliation output](verified_outputs.md#c07) · [Data assertions](verified_outputs.md#v01) · [Monthly assertions](verified_outputs.md#v02)
 
 The independent assessment and 30-minute speaking practice are pending learner completion. [Independent assessment](final_assessment.md) · [Speaking practice](interview_questions.md#30-minute-english-communication-practice)
+
+## Browser lab
+
+The same retail sample now runs in SQLite through WebAssembly. The editor, ten starter topics, six challenges, monthly KPI chart, flashcards and knowledge check were tested in a desktop browser and at a 375-pixel viewport. Browser checks included query errors, empty and truncated results, resetting the editor, and retaining practice progress after reload. The SQL Server Express run remains the evidence for the T-SQL module. [Open the lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/)

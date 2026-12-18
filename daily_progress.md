@@ -21,3 +21,7 @@ The Day 2 guided materials include 20 AI-assisted worked exercises, 12 lesson ex
 Day 3 was revalidated on SQL Server Express on 18 December 2026. All 16 examples, 30 worked exercises and seven case study reports matched the saved output baseline. Two assertion batches checked replay handling, missing data, monthly boundaries, AOV, growth and revenue reconciliation. The 30-minute speaking practice is pending learner completion.
 
 Day 4 includes 30 worked exercises, 10 lesson examples and four case study queries executed on SQL Server Express. Separate assertions passed for ranking ties, deterministic ordering, NULL handling, window frames, replay removal and zero-baseline growth.
+
+## Browser practice
+
+The [interactive SQL lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) uses SQLite with the Day 3 retail dataset. Challenge and quiz scores are private to the browser. The independent assessments above still require learner submissions.

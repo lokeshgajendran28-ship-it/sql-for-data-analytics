@@ -1,87 +1,77 @@
 # SQL for Data Analytics
 
-I’m Lokesh Gajendran, a Dublin-based data analyst. I use this repository to practise SQL Server, document the queries I work through, and explain what the results mean for a business. The retail data is fictional and priced in euro.
+I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my SQL learning path from query fundamentals to business reporting. I use fictional retail data to practise writing SQL, checking results and explaining them in business terms.
 
-## Learning journal
+![SQL Server Express](https://img.shields.io/badge/SQL_Server-Express-9B272D)
+![SQLite](https://img.shields.io/badge/SQLite-Browser_Lab-166876?logo=sqlite)
+![JavaScript](https://img.shields.io/badge/JavaScript-Interactive_Lab-26334A?logo=javascript)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Learning_Lab-26334A?logo=github)
 
-**Day 1 — SQL Fundamentals | Completed**
+[Open the interactive SQL lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) · [Latest learning journal](03-Aggregations/learning_journal_2026-12-18.md) · [Progress tracker](daily_progress.md)
 
-Today I worked through SQL fundamentals using a retail sales dataset. In guided practice, I wrote queries to select columns, list unique categories and filter sales by city and quantity. The remaining worked examples and solutions cover sorting, date ranges, text matching, aggregation and missing values. The walkthrough helped me connect each clause to a reporting question.
+## Learning dashboard
 
-### Progress
-
-| Area | Status | Evidence |
+| Track | Progress | Basis |
 | --- | --- | --- |
-| Day 1 guided materials | **100% complete** | [Lesson and setup](01-SQL-Fundamentals/) |
-| Practical exercises | 15 worked solutions with AI assistance, plus seven learner-submitted queries verified in guided practice | [Exercises](01-SQL-Fundamentals/practice_questions.md) · [Solutions](01-SQL-Fundamentals/solutions.sql) |
-| SQL Server Express | 32 supplied queries tested | [Actual query outputs](01-SQL-Fundamentals/verified_outputs.md) |
-| Retail analysis | Complete | [Business case study](01-SQL-Fundamentals/business_case_study.md) |
-| Interview preparation | 15 questions with spoken answers and follow-ups | [Interview questions](01-SQL-Fundamentals/interview_questions.md) · [Speaking practice](01-SQL-Fundamentals/speaking_practice.md) |
-| Independent assessment | Awaiting submission and review | [10-question assessment](01-SQL-Fundamentals/final_assessment.md) · [Progress log](01-SQL-Fundamentals/daily_progress.md) |
+| Guided modules | `■■■■□□□□□` **44% · 4 of 9** | Four completed modules across the nine learning-path sections below. |
+| Independent assessments | `□□□□` **0% · 0 of 4 recorded** | Four assessments are available and awaiting learner completion or review. |
 
-### What the retail queries showed
+| Module | Guided status | Where to start |
+| --- | --- | --- |
+| [Day 1 · SQL Fundamentals](01-SQL-Fundamentals/) | Complete | [Lesson](01-SQL-Fundamentals/Day-01.md) · [Verified SQL output](01-SQL-Fundamentals/verified_outputs.md) |
+| [Day 2 · SQL Joins](02-SQL-Joins/) | Complete | [Lesson](02-SQL-Joins/Day-02.md) · [Verified SQL output](02-SQL-Joins/verified_outputs.md) |
+| [Day 3 · Aggregations and Business Reporting](03-Aggregations/) | Complete | [Lesson](03-Aggregations/Day-03.md) · [Verified SQL output](03-Aggregations/verified_outputs.md) |
+| [Day 4 · SQL Window Functions](04-Window-Functions/) | Complete | [Lesson](04-Window-Functions/Day-04.md) · [Verified SQL output](04-Window-Functions/verified_outputs.md) |
+| [Subqueries](04-Subqueries/) | Planned | [Section outline](04-Subqueries/README.md) |
+| [Common Table Expressions](05-CTEs/) | Planned | [Section outline](05-CTEs/README.md) |
+| [Data Cleaning](07-Data-Cleaning/) | Planned | [Section outline](07-Data-Cleaning/README.md) |
+| [Business Case Studies](08-Business-Case-Studies/) | Planned | [Section outline](08-Business-Case-Studies/README.md) |
+| [Interview Questions](09-Interview-Questions/) | Planned | [Section outline](09-Interview-Questions/README.md) |
 
-The main sample contained **12 sale lines, 26 units and €1,997.10 in gross sales**. Cork led by location at **€915.00**. Furniture led by revenue at **€790.30**, while Accessories sold the most units (**12**). The split matters because the category selling the most units can bring in less revenue. I’d check margins and compare several full periods before making a stock recommendation.
+The planned case study and interview sections are dedicated future modules. The completed modules already include their own case studies and interview practice.
 
-### What I’m taking into Day 2
+<details>
+<summary>SQL exercises and worked solutions</summary>
 
-- I’ll decide what each row in the result represents before choosing a count, total or average.
-- I’ll use `WHERE` to decide which rows go into a total and `HAVING` to decide which groups appear in the report.
-- I’ll check whether a table contains order IDs before calculating average order value. In Day 1 that metric uses a separate practice table with order IDs.
+| Module | Exercises | Solutions |
+| --- | --- | --- |
+| Day 1 | [Practice questions](01-SQL-Fundamentals/practice_questions.md) | [SQL solutions](01-SQL-Fundamentals/solutions.sql) |
+| Day 2 | [Practice questions](02-SQL-Joins/practice_questions.md) | [SQL solutions](02-SQL-Joins/solutions.sql) · [Explanations](02-SQL-Joins/worked_solutions.md) |
+| Day 3 | [30 practice questions](03-Aggregations/practice_questions.md) | [SQL solutions](03-Aggregations/solutions.sql) · [Explanations](03-Aggregations/worked_solutions.md) |
+| Day 4 | [Practice questions](04-Window-Functions/practice_questions.md) | [SQL solutions](04-Window-Functions/solutions.sql) · [Explanations](04-Window-Functions/worked_solutions.md) |
 
-Next I’ll practise `INNER JOIN` and `LEFT JOIN`, check whether a join key is unique, and compare row counts before and after a join. My goal is to explain why an unmatched product may disappear from one report and stay visible in another.
+</details>
 
-## Day 2 · SQL Joins
+<details>
+<summary>Interview questions and speaking practice</summary>
 
-**Day 2 — SQL Joins | Completed (guided materials and validated exercises)**
+- [Day 1 interview questions](01-SQL-Fundamentals/interview_questions.md) · [Speaking practice](01-SQL-Fundamentals/speaking_practice.md)
+- [Day 2 interview questions](02-SQL-Joins/interview_questions.md)
+- [Day 3 interview questions](03-Aggregations/interview_questions.md) · [30-minute speaking practice](03-Aggregations/interview_questions.md#30-minute-english-communication-practice)
+- [Day 4 interview questions](04-Window-Functions/interview_questions.md)
+- [Browser flashcards and knowledge check](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/#interview)
 
-I use a six-table retail database to practise joins, trace order lines and keep unmatched records visible when the report calls for them. The 20 AI-assisted worked exercises, 12 lesson examples and four case study queries were checked against expected results on SQL Server Express after two setup runs.
+</details>
 
-The November case study shows four completed orders, 11 units and €252.00 in sales. It also flags a pending order with no line details for an operations review.
+## Business case study findings
 
-[Day 2 lesson and setup](02-SQL-Joins/) · [SQL Server Express results](02-SQL-Joins/verified_outputs.md) · [Retail case study](02-SQL-Joins/business_case_study.md)
-
-## Day 3 · SQL Aggregations and Business Reporting
-
-**Completed (guided materials and validated exercises)**
-
-On 18 December 2026, the guided exercises were revalidated on SQL Server Express. The retail scorecard combines grouped counts, conditional KPIs, calendar-based revenue and subtotals. SQL Server Express ran 16 lesson examples, 30 worked solutions, seven case study reports and two assertion batches. The independent assessment and speaking practice are pending learner completion.
-
-The January–May sample contains 12 orders and seven completions. Completed revenue reconciles to €655.00, with an overall AOV of €93.57. April leads at €290.00.
-
-[Day 3 lesson and setup](03-Aggregations/) · [SQL Server Express results](03-Aggregations/verified_outputs.md) · [Retail case study](03-Aggregations/business_case_study.md) · [18 December 2026 learning journal](03-Aggregations/learning_journal_2026-12-18.md) · [Progress tracker](daily_progress.md)
-
-## Day 4 · SQL Window Functions
-
-**Completed (guided materials and validated exercises)**
-
-I use a year of retail receipts to compare regional performance, investigate duplicate imports and track month-over-month revenue. SQL Server Express executed 10 lesson examples, 30 worked exercises and four case study queries. The edge-case assertions passed after setup ran twice. The independent assessment is awaiting submission and review.
-
-The clean feed contains 630 receipts and €40,592 in revenue. November revenue rose 105.80% from October, with Home Office accounting for 68.60% of the increase.
-
-[Day 4 lesson and setup](04-Window-Functions/) · [SQL Server Express results](04-Window-Functions/verified_outputs.md) · [Retail case study](04-Window-Functions/business_case_study.md)
-
-
-## Run the Day 1 materials
-
-1. Connect to SQL Server 2016 or later using SSMS or `sqlcmd`.
-2. Run [setup.sql](01-SQL-Fundamentals/setup.sql). It creates `RetailSalesTraining` if needed and leaves existing training tables intact.
-3. Read the [fundamentals lesson](01-SQL-Fundamentals/Day-01.md), run the [examples](01-SQL-Fundamentals/examples.sql), then compare the results with the [output log](01-SQL-Fundamentals/verified_outputs.md).
-
-With `sqlcmd`, use `-i` to pass a SQL file and `-b` to return a nonzero exit code when a SQL error occurs.
-
-## Learning path
-
-| Section | Status |
+| Case study | What the queries showed |
 | --- | --- |
-| [01 · SQL Fundamentals](01-SQL-Fundamentals/) | Guided walkthrough complete |
-| [02 · SQL Joins](02-SQL-Joins/) | Guided materials and exercises validated |
-| [03 · Aggregations](03-Aggregations/) | Guided materials and exercises validated |
-| [04 · Subqueries](04-Subqueries/) | Planned |
-| [05 · Common Table Expressions](05-CTEs/) | Planned |
-| [Window Functions · Day 4](04-Window-Functions/) | Guided materials and exercises validated |
-| [07 · Data Cleaning](07-Data-Cleaning/) | Planned |
-| [08 · Business Case Studies](08-Business-Case-Studies/) | Planned |
-| [09 · Interview Questions](09-Interview-Questions/) | Planned |
+| [Day 1 · Retail sales](01-SQL-Fundamentals/business_case_study.md) | 12 sale lines and 26 units generated €1,997.10 in gross sales. Furniture led revenue, while Accessories led units. |
+| [Day 2 · Order joins](02-SQL-Joins/business_case_study.md) | Four completed November orders produced €252.00 in sales. A pending order lacked line details. |
+| [Day 3 · Harbour Home & Trail](03-Aggregations/business_case_study.md) | Seven of 12 orders completed, generating €655.00 at €93.57 AOV. April led with €290.00. Line and order totals reconciled after replay removal. |
+| [Day 4 · Retail receipts](04-Window-Functions/business_case_study.md) | The clean feed contained 630 receipts and €40,592 in revenue. November revenue rose 105.80% from October. |
+
+## Latest entry · 18 December 2026
+
+Day 3’s guided SQL passed all 55 batches on SQL Server Express. The dated journal includes the monthly scorecard SQL, category revenue SQL and their actual result tables. The independent assessment remains pending learner completion. [Day 3 learning journal](03-Aggregations/learning_journal_2026-12-18.md) · [All verified results](03-Aggregations/verified_outputs.md)
+
+## Run the SQL
+
+- **In the browser.** The [learning lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) runs SQLite through sql.js and WebAssembly using a copy of the Day 3 retail dataset. It stores challenge progress, quiz answers and theme preferences in your browser.
+- **In SQL Server Express.** Follow the setup instructions in the module you’re studying. In [Day 3](03-Aggregations/), run `setup.sql` and the worked scripts in the same SQL Server session, or use `validate.ps1` to compare results with the saved baseline.
+- **Dialect differences.** The lab uses SQLite’s `LIMIT` and `date(..., 'start of month')`. Run the repository’s T-SQL examples using `TOP`, `DATEFROMPARTS`, `ROLLUP` and `GROUPING SETS` in SQL Server.
+
+To serve the lab locally, run `python -m http.server 8000 --directory docs` with Python installed and open `http://localhost:8000`. The pinned [sql.js 1.13.0](https://github.com/sql-js/sql.js/releases/tag/v1.13.0) runtime is included with its [MIT license](docs/vendor/sql.js/LICENSE).
 
 **Lokesh Gajendran** · [LinkedIn](https://www.linkedin.com/in/lokesh-gajendran/) · [Portfolio](https://lokeshgajendran28-ship-it.github.io/)
