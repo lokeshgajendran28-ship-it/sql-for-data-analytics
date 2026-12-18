@@ -41,9 +41,15 @@ The November case study shows four completed orders, 11 units and €252.00 in s
 
 [Day 2 lesson and setup](02-SQL-Joins/) · [SQL Server Express results](02-SQL-Joins/verified_outputs.md) · [Retail case study](02-SQL-Joins/business_case_study.md)
 
-**Day 3 — Subqueries and CTEs | Upcoming**
+## Day 3 · SQL Aggregations and Business Reporting
 
-[Learning objectives](02-SQL-Joins/Day-02.md#what-im-taking-into-day-3) · [Progress tracker and independent assessment status](daily_progress.md)
+**Completed (guided materials and validated exercises)**
+
+The retail scorecard combines grouped counts, conditional KPIs, calendar-based revenue and subtotals. SQL Server Express ran 16 lesson examples, 30 worked solutions, seven case study reports and two assertion batches. The independent assessment and speaking practice are pending learner completion.
+
+The January–May sample contains 12 orders and seven completions. Completed revenue reconciles to €655.00, with an overall AOV of €93.57. April leads at €290.00.
+
+[Day 3 lesson and setup](03-Aggregations/) · [SQL Server Express results](03-Aggregations/verified_outputs.md) · [Retail case study](03-Aggregations/business_case_study.md) · [Progress tracker](daily_progress.md)
 
 ## Day 4 · SQL Window Functions
 
@@ -70,9 +76,9 @@ With `sqlcmd`, use `-i` to pass a SQL file and `-b` to return a nonzero exit cod
 | --- | --- |
 | [01 · SQL Fundamentals](01-SQL-Fundamentals/) | Guided walkthrough complete |
 | [02 · SQL Joins](02-SQL-Joins/) | Guided materials and exercises validated |
-| [03 · Aggregations](03-Aggregations/) | Planned |
-| [04 · Subqueries](04-Subqueries/) | Upcoming with Day 3 |
-| [05 · Common Table Expressions](05-CTEs/) | Upcoming with Day 3 |
+| [03 · Aggregations](03-Aggregations/) | Guided materials and exercises validated |
+| [04 · Subqueries](04-Subqueries/) | Planned |
+| [05 · Common Table Expressions](05-CTEs/) | Planned |
 | [Window Functions · Day 4](04-Window-Functions/) | Guided materials and exercises validated |
 | [07 · Data Cleaning](07-Data-Cleaning/) | Planned |
 | [08 · Business Case Studies](08-Business-Case-Studies/) | Planned |

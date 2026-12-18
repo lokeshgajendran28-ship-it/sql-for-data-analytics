@@ -1,0 +1,315 @@
+[E01 - COUNT()]
+Orders|IdentifiedOrders
+12|11
+
+[E02 - COUNT(DISTINCT)]
+KnownBuyers
+3
+
+[E03 - SUM()]
+Revenue
+655.00
+
+[E04 - AVG()]
+AOV
+93.57
+
+[E05 - MIN() and MAX()]
+Smallest|Largest
+20.00|210.00
+
+[E06 - GROUP BY]
+Status|Orders
+Cancelled|2
+Completed|7
+Pending|3
+
+[E07 - GROUP BY multiple columns]
+MonthStart|Status|Orders
+2026-01-01|Cancelled|1
+2026-01-01|Completed|2
+2026-02-01|Completed|3
+2026-02-01|Pending|1
+2026-03-01|Cancelled|1
+2026-04-01|Completed|2
+2026-04-01|Pending|2
+
+[E08 - HAVING]
+Region|Revenue
+West|340.00
+
+[E09 - WHERE vs HAVING]
+Region|CompletedOrders
+East|3
+West|3
+
+[E10 - CASE WHEN]
+OrderID|RevenueTreatment
+101|Recognised
+102|Recognised
+103|Excluded
+104|Recognised
+105|Recognised
+106|Recognised
+107|Excluded
+108|Excluded
+109|Recognised
+110|Recognised
+111|Excluded
+112|Excluded
+
+[E11 - Conditional aggregation]
+TotalOrders|CompletedOrders
+12|7
+
+[E12 - NULL handling]
+MissingDiscounts|TotalDiscount
+9|30.00
+
+[E13 - Date-based aggregation]
+MonthStart|Revenue
+2026-01-01|145.00
+2026-02-01|220.00
+2026-04-01|290.00
+
+[E14 - Revenue and KPI calculations]
+Revenue|CompletedOrders|AOV
+655.00|7|93.57
+
+[E15 - ROLLUP]
+RegionLabel|Revenue
+Unknown|20.00
+East|295.00
+West|340.00
+All regions|655.00
+
+[E16 - GROUPING SETS]
+MonthStart|RegionLabel|Revenue
+2026-01-01|All regions|145.00
+2026-02-01|All regions|220.00
+2026-04-01|All regions|290.00
+NULL|Unknown|20.00
+NULL|East|295.00
+NULL|West|340.00
+NULL|All regions|655.00
+
+[P01]
+TotalOrders
+12
+
+[P02]
+IdentifiedOrders
+11
+
+[P03]
+KnownCustomers
+4
+
+[P04]
+Lines
+16
+
+[P05]
+Units
+3
+
+[P06]
+MeanLineNet
+32.50
+
+[P07]
+MinQty|MaxQty
+1|3
+
+[P08]
+Status|Orders
+Cancelled|2
+Completed|7
+Pending|3
+
+[P09]
+MissingDiscounts
+9
+
+[P10]
+JanuaryOrders
+3
+
+[P11]
+Region|Status|Orders
+NULL|Completed|1
+East|Cancelled|2
+East|Completed|3
+West|Completed|3
+West|Pending|3
+
+[P12]
+Status|Orders
+Completed|7
+Pending|3
+
+[P13]
+Region|Revenue
+West|340.00
+
+[P14]
+Bucket|Orders
+High|2
+Standard|5
+
+[P15]
+Pending|Cancelled
+3|2
+
+[P16]
+SuppliedAverage|AllLinesAverage
+4.29|1.88
+
+[P17]
+MonthStart|Region|Orders|Revenue
+2026-01-01|East|1|65.00
+2026-01-01|West|1|80.00
+2026-02-01|NULL|1|20.00
+2026-02-01|East|1|150.00
+2026-02-01|West|1|50.00
+2026-04-01|East|1|80.00
+2026-04-01|West|1|210.00
+
+[P18]
+MonthStart|Status|AllMonths|AllStatuses|Orders
+2026-01-01|Cancelled|0|0|1
+2026-01-01|Completed|0|0|2
+2026-01-01|NULL|0|1|3
+2026-02-01|Completed|0|0|3
+2026-02-01|Pending|0|0|1
+2026-02-01|NULL|0|1|4
+2026-03-01|Cancelled|0|0|1
+2026-03-01|NULL|0|1|1
+2026-04-01|Completed|0|0|2
+2026-04-01|Pending|0|0|2
+2026-04-01|NULL|0|1|4
+NULL|NULL|1|1|12
+
+[P19]
+CustomerID|Region|AllCustomers|AllRegions|Revenue
+NULL|NULL|0|1|20.00
+1|NULL|0|1|215.00
+2|NULL|0|1|290.00
+3|NULL|0|1|130.00
+NULL|NULL|1|0|20.00
+NULL|East|1|0|295.00
+NULL|West|1|0|340.00
+NULL|NULL|1|1|655.00
+
+[P20]
+LineID|ExcessCopies
+5|1
+
+[P21]
+MonthStart|TotalOrders|CompletedOrders|Revenue|AOV
+2026-01-01|3|2|145.00|72.50
+2026-02-01|4|3|220.00|73.33
+2026-03-01|1|0|0.00|NULL
+2026-04-01|4|2|290.00|145.00
+2026-05-01|0|0|0.00|NULL
+
+[P22]
+Category|Revenue
+Home|350.00
+Outdoors|305.00
+
+[P23]
+ProductName|Units|Revenue
+Shelf|3|230.00
+Daypack|3|170.00
+
+[P24]
+CustomerID|Orders|Spend
+2|2|290.00
+1|2|215.00
+3|2|130.00
+
+[P25]
+RegionLabel|Orders|Revenue
+West|3|340.00
+East|3|295.00
+Unknown|1|20.00
+
+[P26]
+MonthStart|Revenue|PreviousRevenue|GrowthPct
+2026-01-01|145.00|NULL|NULL
+2026-02-01|220.00|145.00|51.72
+2026-03-01|0.00|220.00|-100.00
+2026-04-01|290.00|0.00|NULL
+2026-05-01|0.00|290.00|-100.00
+
+[P27]
+Status|Orders|OrdersWithDetail|KnownValue
+Cancelled|2|2|120.00
+Completed|7|7|655.00
+Pending|3|2|100.00
+
+[P28]
+OrderID|Status
+111|Pending
+
+[P29]
+LineRevenue|HeaderRevenue|Difference
+655.00|655.00|0.00
+
+[P30]
+UnknownRevenue|UnknownPct
+20.00|3.05
+
+[C01 - Monthly scorecard]
+MonthStart|TotalOrders|CompletedOrders|Revenue|AOV
+2026-01-01|3|2|145.00|72.50
+2026-02-01|4|3|220.00|73.33
+2026-03-01|1|0|0.00|NULL
+2026-04-01|4|2|290.00|145.00
+2026-05-01|0|0|0.00|NULL
+
+[C02 - Category sales]
+Category|Revenue
+Home|350.00
+Outdoors|305.00
+
+[C03 - Product performance]
+ProductName|Units|Revenue
+Shelf|3|230.00
+Daypack|3|170.00
+Insulated Bottle|7|135.00
+Desk Lamp|5|120.00
+
+[C04 - Customer spending]
+CustomerID|Orders|Revenue
+2|2|290.00
+1|2|215.00
+3|2|130.00
+NULL|1|20.00
+
+[C05 - Regional performance]
+RegionLabel|Orders|Revenue
+West|3|340.00
+East|3|295.00
+Unknown|1|20.00
+
+[C06 - Monthly growth]
+MonthStart|Revenue|PreviousRevenue|GrowthPct
+2026-01-01|145.00|NULL|NULL
+2026-02-01|220.00|145.00|51.72
+2026-03-01|0.00|220.00|-100.00
+2026-04-01|290.00|0.00|NULL
+2026-05-01|0.00|290.00|-100.00
+
+[C07 - Data quality and reconciliation]
+ImportedRows|ReplayRows|CanonicalLines|OrdersWithoutLines|CompletedWithoutLines|CompletedWithoutCustomer|CompletedWithoutRegion|MissingDiscounts|LineRevenue|OrderRevenue
+17|1|16|1|0|1|1|9|655.00|655.00
+
+[V01 - Retail data and reconciliation]
+DataAndReconciliation
+PASS
+
+[V02 - Monthly boundaries, zero sales and zero baseline]
+MonthlyEdges
+PASS
