@@ -64,7 +64,7 @@ The planned case study and interview sections are dedicated future modules. The 
 
 ## Latest entry · 18 December 2026
 
-Day 3’s guided SQL passed all 55 batches on SQL Server Express. The dated journal includes the monthly scorecard SQL, category revenue SQL and their actual result tables. The independent assessment remains pending learner completion. [Day 3 learning journal](03-Aggregations/learning_journal_2026-12-18.md) · [All verified results](03-Aggregations/verified_outputs.md)
+Day 3’s guided SQL passed all 55 batches on SQL Server Express. The dated journal includes the monthly scorecard SQL, category revenue SQL and their actual result tables. The independent assessment remains pending learner completion. [Day 3 learning journal](03-Aggregations/learning_journal_2026-12-18.md) · [All verified results](03-Aggregations/verified_outputs.md) · [Day 3 discussion](https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/discussions/1) · [Day 3 release](https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/releases/tag/day-03-aggregations)
 
 ## Run the SQL
 
