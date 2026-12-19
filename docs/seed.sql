@@ -45,3 +45,13 @@ SELECT o.*, date(o.order_date, 'start of month') AS month_start,
 FROM orders AS o
 LEFT JOIN sales AS s ON s.order_id = o.order_id
 GROUP BY o.order_id;
+
+-- Day 5 roster and employee hierarchy.
+CREATE TABLE customers (customer_id INTEGER PRIMARY KEY, customer_name TEXT NOT NULL, home_region TEXT NOT NULL);
+INSERT INTO customers VALUES
+(1,'Aoife Byrne','East'),(2,'Niall Walsh','West'),(3,'Lisa Chen','East'),
+(4,'Priya Shah','West'),(5,'Sean Kelly','South'),(6,'Eimear Finn','West');
+
+CREATE TABLE employees (employee_id INTEGER PRIMARY KEY, employee_name TEXT NOT NULL, manager_id INTEGER REFERENCES employees(employee_id));
+INSERT INTO employees VALUES
+(1,'Morgan',NULL),(2,'Alex',1),(3,'Casey',1),(4,'Jamie',2),(5,'Robin',2),(6,'Drew',4);

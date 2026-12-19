@@ -1,3 +1,5 @@
+import { day5Topics, day5Challenges, day5Flashcards } from './day5.js';
+
 const monthly = `SELECT m.month_start, COUNT(f.order_id) AS orders,
        COUNT(CASE WHEN f.status = 'Completed' THEN 1 END) AS completed,
        ROUND(COALESCE(SUM(CASE WHEN f.status = 'Completed' THEN f.order_net END), 0), 2) AS revenue,
@@ -138,3 +140,6 @@ export const quiz = [
   ['Which syntax is specific to the companion SQL Server examples?',
     ['CASE WHEN', 'ROLLUP', 'JOIN'], 1, 'The SQLite lab combines different subtotal levels with UNION ALL.']
 ];
+topics.push(...day5Topics);
+challenges.push(...day5Challenges);
+flashcards.push(...day5Flashcards);

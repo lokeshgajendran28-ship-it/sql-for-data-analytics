@@ -6,6 +6,7 @@
 | Day 2 — SQL Joins | Completed (guided materials and validated exercises) | [Day 2 lesson](02-SQL-Joins/) · [SQL Server Express results](02-SQL-Joins/verified_outputs.md) |
 | Day 3 — SQL Aggregations and Business Reporting | Completed (guided materials and validated exercises) | [Day 3 lesson](03-Aggregations/) · [SQL Server Express results](03-Aggregations/verified_outputs.md) · [18 December 2026 learning journal](03-Aggregations/learning_journal_2026-12-18.md) |
 | Day 4 — SQL Window Functions | Completed (guided materials and validated exercises) | [Day 4 lesson](04-Window-Functions/) · [SQL Server Express results](04-Window-Functions/verified_outputs.md) |
+| Day 5 — Subqueries and CTEs · 19 December 2026 | Completed (guided materials and validated exercises) | [Day 5 lesson](05-CTEs/) · [SQL Server Express results](05-CTEs/verified_outputs.md) · [Learning journal](05-CTEs/learning_journal_2026-12-19.md) |
 
 ## Independent learning
 
@@ -15,6 +16,7 @@
 | [Day 2](02-SQL-Joins/final_assessment.md) | Awaiting submission and review |
 | [Day 3](03-Aggregations/final_assessment.md) | Pending learner completion |
 | [Day 4](04-Window-Functions/final_assessment.md) | Awaiting submission and review |
+| [Day 5](05-CTEs/final_assessment.md) | Pending learner completion |
 
 The Day 2 guided materials include 20 AI-assisted worked exercises, 12 lesson examples and four case study queries. I record independent submissions and speaking practice separately.
 
@@ -22,6 +24,8 @@ Day 3 was revalidated on SQL Server Express on 18 December 2026. All 16 examples
 
 Day 4 includes 30 worked exercises, 10 lesson examples and four case study queries executed on SQL Server Express. Separate assertions passed for ranking ties, deterministic ordering, NULL handling, window frames, replay removal and zero-baseline growth.
 
+Day 5 ran 15 examples, 30 worked solutions and six case study reports on SQL Server Express. One additional assertion batch passed for completed-revenue reconciliation, guest NULL handling, order absence and hierarchy depth.
+
 ## Browser practice
 
-The [interactive SQL lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) uses SQLite with the Day 3 retail dataset. Challenge and quiz scores are private to the browser. The independent assessments above still require learner submissions.
+The [interactive SQL lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) uses SQLite with the Day 3 retail dataset plus the Day 5 customer roster and employee hierarchy. Day 5 adds 15 examples, six challenges and 20 flashcards. Challenge and quiz scores are private to the browser. The independent assessments above still require learner submissions.
