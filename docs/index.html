@@ -23,7 +23,7 @@
       <div>
         <p class="eyebrow"><span class="signal" aria-hidden="true"></span> RETAIL ANALYTICS LAB</p>
         <h1 id="title">From SQL query<br>to business insight.</h1>
-        <p>Explore orders, revenue and customer activity for Harbour Home &amp; Trail, a fictional Irish retailer. Write a query and run it against the sample data in your browser.</p>
+        <p>Explore orders, revenue and customer activity for Harbour Home &amp; Trail, a fictional Irish retailer. Day 6 adds a separate synthetic Irish merchant payment feed for practising data cleaning and payment analysis.</p>
         <a class="primary" href="#workbench">Open the workbench <span aria-hidden="true">↓</span></a>
       </div>
       <section class="panel snapshot" aria-labelledby="snapshot-title">
@@ -60,6 +60,8 @@
               <dt>sales</dt><dd>line_id, order_id, product_id, product_name, category, qty, discount, net</dd>
               <dt>order_facts</dt><dd>order_id, order_date, month_start, customer_id, region, status, line_count, order_net</dd>
               <dt>months</dt><dd>month_start</dd>
+              <dt>raw_payments</dt><dd>ingest_id, attempt_id, transaction_id, customer_raw, channel_raw, status_raw, amount_raw, currency_raw, event_day</dd>
+              <dt>clean_payments</dt><dd>attempt_id, transaction_id, event_day, customer_id, channel, status, currency, amount, quality_status</dd>
             </dl>
           </details>
           <details>
@@ -67,6 +69,7 @@
             <p>This lab uses SQLite with sql.js. Use <code>LIMIT</code> and <code>date(..., 'start of month')</code> here. SQL Server uses <code>TOP</code> and supports <code>DATEFROMPARTS</code>, <code>ROLLUP</code> and <code>GROUPING SETS</code>. Run those examples in SQL Server Express.</p>
             <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/03-Aggregations">Day 3 T-SQL module ↗</a>
             <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/05-CTEs">Day 5 T-SQL module ↗</a>
+            <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/07-Data-Cleaning">Day 6 T-SQL module ↗</a>
           </details>
         </aside>
         <div class="workspace">
@@ -98,7 +101,7 @@
       <progress id="progress" max="6" value="0" aria-label="Browser challenges solved"></progress>
       <div id="challenges" class="challenge-grid"></div>
       <div class="panel challenge-detail" id="challenge-detail" hidden>
-        <h3 id="challenge-title"></h3>
+        <h3 id="challenge-title" tabindex="-1"></h3>
         <p id="challenge-prompt"></p>
         <div class="button-row">
           <button type="button" id="challenge-start" class="primary">Open in editor</button>

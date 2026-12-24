@@ -3,10 +3,13 @@ importScripts('./vendor/sql.js/sql-wasm.js');
 const engine = initSqlJs({
   locateFile: filename => new URL('./vendor/sql.js/' + filename, self.location.href).href
 });
-const seed = fetch('./seed.sql').then(response => {
+const loadSeed = path => fetch(path).then(response => {
   if (!response.ok) throw new Error('The sample dataset could not be loaded.');
   return response.text();
 });
+
+const seed = Promise.all([loadSeed('./seed.sql'), loadSeed('./payments.sql')])
+  .then(schemas => schemas.join('\n\n'));
 
 function readResults(db, sql) {
   const results = [];

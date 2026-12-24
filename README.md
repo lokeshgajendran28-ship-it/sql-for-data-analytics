@@ -7,14 +7,14 @@ I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my 
 ![JavaScript](https://img.shields.io/badge/JavaScript-Interactive_Lab-26334A?logo=javascript)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Learning_Lab-26334A?logo=github)
 
-[Open the interactive SQL lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) · [Latest learning journal](05-CTEs/learning_journal_2026-12-19.md) · [Progress tracker](daily_progress.md)
+[Open the interactive SQL lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) · [Latest learning journal](07-Data-Cleaning/learning_journal_2026-12-24.md) · [Progress tracker](daily_progress.md)
 
 ## Learning dashboard
 
 | Track | Progress | Basis |
 | --- | --- | --- |
-| Guided sections | `■■■■■■□□□` **67% · 6 of 9** | Five guided days cover six sections. Day 5 covers both subqueries and CTEs. |
-| Independent assessments | `□□□□□` **0% · 0 of 5 recorded** | Five assessments are available and awaiting learner completion or review. |
+| Guided sections | `■■■■■■■□□` **78% · 7 of 9** | Six guided days cover seven sections. Day 5 covers both subqueries and CTEs. |
+| Independent assessments | `□□□□□□` **0% · 0 of 6 recorded** | Six assessments are available and awaiting learner completion or review. |
 
 | Module | Guided status | Where to start |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my 
 | [Day 4 · SQL Window Functions](04-Window-Functions/) | Complete | [Lesson](04-Window-Functions/Day-04.md) · [Verified SQL output](04-Window-Functions/verified_outputs.md) |
 | [Day 5 · Subqueries](04-Subqueries/) | Complete | [Lesson](05-CTEs/Day-05.md) · [Verified SQL output](05-CTEs/verified_outputs.md) |
 | [Day 5 · Common Table Expressions](05-CTEs/) | Complete | [Lesson](05-CTEs/Day-05.md) · [Verified SQL output](05-CTEs/verified_outputs.md) |
-| [Data Cleaning](07-Data-Cleaning/) | Planned | [Section outline](07-Data-Cleaning/README.md) |
+| [Day 6 · Data Cleaning for Payment Analytics](07-Data-Cleaning/) | Complete | [Lesson](07-Data-Cleaning/Day-06.md) · [Verified SQL output](07-Data-Cleaning/verified_outputs.md) |
 | [Business Case Studies](08-Business-Case-Studies/) | Planned | [Section outline](08-Business-Case-Studies/README.md) |
 | [Interview Questions](09-Interview-Questions/) | Planned | [Section outline](09-Interview-Questions/README.md) |
 
@@ -63,9 +63,14 @@ The planned case study and interview sections are dedicated future modules. The 
 | [Day 2 · Order joins](02-SQL-Joins/business_case_study.md) | Four completed November orders produced €252.00 in sales. A pending order lacked line details. |
 | [Day 3 · Harbour Home & Trail](03-Aggregations/business_case_study.md) | Seven of 12 orders completed, generating €655.00 at €93.57 AOV. April led with €290.00. Line and order totals reconciled after replay removal. |
 | [Day 4 · Retail receipts](04-Window-Functions/business_case_study.md) | The clean feed contained 630 receipts and €40,592 in revenue. November revenue rose 105.80% from October. |
+| [Day 6 · Irish merchant payment performance](07-Data-Cleaning/business_case_study.md) | The synthetic feed produced €560.00 in approved volume, with 66.67% approval per decided attempt and 72.73% success per decided transaction. |
 | [Day 5 · Customer and product performance](05-CTEs/business_case_study.md) | Two registered customers exceeded the spend average. West led regional revenue at €340 of €655. |
 
-## Latest entry · 19 December 2026
+## Latest entry · 24 December 2026
+
+Day 6 covers payment data cleaning, replay handling, customer identification and KPI reconciliation. SQL Server Express executed 50 result queries. The independent assessment remains pending learner completion. [Day 6 learning journal](07-Data-Cleaning/learning_journal_2026-12-24.md) · [Verified outputs](07-Data-Cleaning/verified_outputs.md)
+
+## Previous entry · 19 December 2026
 
 Day 5 covers subqueries and CTEs through 15 worked examples, 30 exercises and six retail reports. The independent assessment remains pending learner completion. [Day 5 learning journal](05-CTEs/learning_journal_2026-12-19.md) · [SQL Server Express results](05-CTEs/verified_outputs.md)
 
@@ -75,7 +80,7 @@ Day 3’s guided SQL passed all 55 batches on SQL Server Express. The dated jour
 
 ## Run the SQL
 
-- **In the browser.** The [learning lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) runs SQLite through sql.js and WebAssembly using the Day 3 retail dataset plus the Day 5 customer roster and employee hierarchy. It stores challenge progress, quiz answers and theme preferences in your browser.
+- **In the browser.** The [learning lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) runs SQLite through sql.js and WebAssembly using the Day 3 retail dataset plus the Day 5 customer roster and employee hierarchy and the Day 6 synthetic payments feed. It stores challenge progress, quiz answers and theme preferences in your browser.
 - **In SQL Server Express.** Follow the setup instructions in the module you’re studying. In [Day 3](03-Aggregations/), run `setup.sql` and the worked scripts in the same SQL Server session, or use `validate.ps1` to compare results with the saved baseline.
 - **Dialect differences.** The lab uses SQLite’s `LIMIT` and `date(..., 'start of month')`. Run the repository’s T-SQL examples using `TOP`, `DATEFROMPARTS`, `ROLLUP` and `GROUPING SETS` in SQL Server.
 

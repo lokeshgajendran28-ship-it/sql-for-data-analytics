@@ -309,6 +309,7 @@ function renderChallenges() {
       byId('challenge-prompt').textContent = challenge[3];
       byId('challenge-detail').hidden = false;
       setAnswer(false);
+      byId('challenge-title').focus();
       renderChallenges();
     });
     return button;

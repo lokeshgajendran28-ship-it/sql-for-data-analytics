@@ -1,3 +1,4 @@
+import { day6Topics, day6Challenges, day6Flashcards, day6Quiz } from './day6.js';
 import { day5Topics, day5Challenges, day5Flashcards } from './day5.js';
 
 const monthly = `SELECT m.month_start, COUNT(f.order_id) AS orders,
@@ -142,4 +143,7 @@ export const quiz = [
 ];
 topics.push(...day5Topics);
 challenges.push(...day5Challenges);
-flashcards.push(...day5Flashcards);
+flashcards.push(...day5Flashcards, ...day6Flashcards);
+topics.push(...day6Topics);
+challenges.push(...day6Challenges);
+quiz.push(...day6Quiz);
