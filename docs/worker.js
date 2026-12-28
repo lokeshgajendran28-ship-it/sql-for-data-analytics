@@ -8,7 +8,7 @@ const loadSeed = path => fetch(path).then(response => {
   return response.text();
 });
 
-const seed = Promise.all([loadSeed('./seed.sql'), loadSeed('./payments.sql')])
+const seed = Promise.all([loadSeed('./seed.sql'), loadSeed('./payments.sql'), loadSeed('./retail-close.sql')])
   .then(schemas => schemas.join('\n\n'));
 
 function readResults(db, sql) {

@@ -13,8 +13,8 @@ I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my 
 
 | Track | Progress | Basis |
 | --- | --- | --- |
-| Guided sections | `■■■■■■■□□` **78% · 7 of 9** | Six guided days cover seven sections. Day 5 covers both subqueries and CTEs. |
-| Independent assessments | `□□□□□□` **0% · 0 of 6 recorded** | Six assessments are available and awaiting learner completion or review. |
+| Guided sections | `■■■■■■■■□` **89% · 8 of 9** | Seven guided days cover eight sections. Day 5 covers both subqueries and CTEs. |
+| Independent assessments | `□□□□□□□` **0% · 0 of 7 recorded** | Seven sets of independent work are available and awaiting learner completion or review. |
 
 | Module | Guided status | Where to start |
 | --- | --- | --- |
@@ -25,10 +25,10 @@ I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my 
 | [Day 5 · Subqueries](04-Subqueries/) | Complete | [Lesson](05-CTEs/Day-05.md) · [Verified SQL output](05-CTEs/verified_outputs.md) |
 | [Day 5 · Common Table Expressions](05-CTEs/) | Complete | [Lesson](05-CTEs/Day-05.md) · [Verified SQL output](05-CTEs/verified_outputs.md) |
 | [Day 6 · Data Cleaning for Payment Analytics](07-Data-Cleaning/) | Complete | [Lesson](07-Data-Cleaning/Day-06.md) · [Verified SQL output](07-Data-Cleaning/verified_outputs.md) |
-| [Business Case Studies](08-Business-Case-Studies/) | Planned | [Section outline](08-Business-Case-Studies/README.md) |
+| [Day 7 · Business Case Studies](08-Business-Case-Studies/) | Materials available | [December retail close](08-Business-Case-Studies/case_study.md) |
 | [Interview Questions](09-Interview-Questions/) | Planned | [Section outline](09-Interview-Questions/README.md) |
 
-The planned case study and interview sections are dedicated future modules. The completed modules already include their own case studies and interview practice.
+The dedicated Interview Questions module is planned. The guided modules include their own interview practice.
 
 <details>
 <summary>SQL exercises and worked solutions</summary>
@@ -40,6 +40,8 @@ The planned case study and interview sections are dedicated future modules. The 
 | Day 3 | [30 practice questions](03-Aggregations/practice_questions.md) | [SQL solutions](03-Aggregations/solutions.sql) · [Explanations](03-Aggregations/worked_solutions.md) |
 | Day 4 | [Practice questions](04-Window-Functions/practice_questions.md) | [SQL solutions](04-Window-Functions/solutions.sql) · [Explanations](04-Window-Functions/worked_solutions.md) |
 | Day 5 | [30 practice questions](05-CTEs/practice_questions.md) | [SQL solutions](05-CTEs/solutions.sql) |
+| Day 6 | [Practice questions](07-Data-Cleaning/practice_questions.md) | [SQL solutions](07-Data-Cleaning/solutions.sql) |
+| Day 7 | [10 independent exercises](08-Business-Case-Studies/practice_questions.md) | [SQL solutions](08-Business-Case-Studies/solutions.sql) |
 
 </details>
 
@@ -51,6 +53,7 @@ The planned case study and interview sections are dedicated future modules. The 
 - [Day 3 interview questions](03-Aggregations/interview_questions.md) · [30-minute speaking practice](03-Aggregations/interview_questions.md#30-minute-english-communication-practice)
 - [Day 4 interview questions](04-Window-Functions/interview_questions.md)
 - [Day 5 interview questions](05-CTEs/interview_questions.md)
+- [Day 7 interview questions](08-Business-Case-Studies/interview_questions.md)
 - [Browser flashcards and knowledge check](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/#interview)
 
 </details>

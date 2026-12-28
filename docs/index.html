@@ -23,7 +23,7 @@
       <div>
         <p class="eyebrow"><span class="signal" aria-hidden="true"></span> RETAIL ANALYTICS LAB</p>
         <h1 id="title">From SQL query<br>to business insight.</h1>
-        <p>Explore orders, revenue and customer activity for Harbour Home &amp; Trail, a fictional Irish retailer. Day 6 adds a separate synthetic Irish merchant payment feed for practising data cleaning and payment analysis.</p>
+        <p>Explore orders, revenue and customer activity for Harbour Home &amp; Trail, a fictional Irish retailer. Day 6 adds a separate synthetic Irish merchant payment feed for practising data cleaning and payment analysis. Day 7 covers retail sales and cash reconciliation.</p>
         <a class="primary" href="#workbench">Open the workbench <span aria-hidden="true">↓</span></a>
       </div>
       <section class="panel snapshot" aria-labelledby="snapshot-title">
@@ -61,6 +61,10 @@
               <dt>order_facts</dt><dd>order_id, order_date, month_start, customer_id, region, status, line_count, order_net</dd>
               <dt>months</dt><dd>month_start</dd>
               <dt>raw_payments</dt><dd>ingest_id, attempt_id, transaction_id, customer_raw, channel_raw, status_raw, amount_raw, currency_raw, event_day</dd>
+              <dt>case_orders</dt><dd>order_id, customer_id, order_day, channel, status</dd>
+              <dt>case_lines</dt><dd>line_id, order_id, category, units, unit_cents</dd>
+              <dt>case_payments</dt><dd>event_id, order_id, event_day, event_type, cents</dd>
+              <dt>case_facts</dt><dd>order_id, customer_id, order_day, channel, status, sales_cents, captured_cents, refunded_cents</dd>
               <dt>clean_payments</dt><dd>attempt_id, transaction_id, event_day, customer_id, channel, status, currency, amount, quality_status</dd>
             </dl>
           </details>
@@ -70,6 +74,7 @@
             <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/03-Aggregations">Day 3 T-SQL module ↗</a>
             <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/05-CTEs">Day 5 T-SQL module ↗</a>
             <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/07-Data-Cleaning">Day 6 T-SQL module ↗</a>
+            <a href="https://github.com/lokeshgajendran28-ship-it/sql-for-data-analytics/tree/main/08-Business-Case-Studies">Day 7 T-SQL module ↗</a>
           </details>
         </aside>
         <div class="workspace">
