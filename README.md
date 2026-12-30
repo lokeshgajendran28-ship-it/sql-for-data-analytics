@@ -13,8 +13,8 @@ I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my 
 
 | Track | Progress | Basis |
 | --- | --- | --- |
-| Guided sections | `■■■■■■■■□` **89% · 8 of 9** | Seven guided days cover eight sections. Day 5 covers both subqueries and CTEs. |
-| Independent assessments | `□□□□□□□` **0% · 0 of 7 recorded** | Seven sets of independent work are available and awaiting learner completion or review. |
+| Guided sections | `■■■■■■■■■` **100% · 9 of 9 prepared** | Eight guided days cover nine sections. Day 5 covers both subqueries and CTEs. |
+| Independent assessments | `□□□□□□□□` **0% · 0 of 8 recorded** | Eight sets of independent work are available and awaiting learner completion or review. |
 
 | Module | Guided status | Where to start |
 | --- | --- | --- |
@@ -26,9 +26,9 @@ I’m Lokesh Gajendran, a Dublin-based data analyst. This repository follows my 
 | [Day 5 · Common Table Expressions](05-CTEs/) | Complete | [Lesson](05-CTEs/Day-05.md) · [Verified SQL output](05-CTEs/verified_outputs.md) |
 | [Day 6 · Data Cleaning for Payment Analytics](07-Data-Cleaning/) | Complete | [Lesson](07-Data-Cleaning/Day-06.md) · [Verified SQL output](07-Data-Cleaning/verified_outputs.md) |
 | [Day 7 · Business Case Studies](08-Business-Case-Studies/) | Materials available | [December retail close](08-Business-Case-Studies/case_study.md) |
-| [Interview Questions](09-Interview-Questions/) | Planned | [Section outline](09-Interview-Questions/README.md) |
+| [Day 8 · SQL Interview Questions](09-Interview-Questions/) | Content prepared | [Interview module guide](09-Interview-Questions/README.md) |
 
-The dedicated Interview Questions module is planned. The guided modules include their own interview practice.
+All sections on the existing roadmap have guided materials. Independent work is tracked in the [progress tracker](daily_progress.md).
 
 <details>
 <summary>SQL exercises and worked solutions</summary>
@@ -42,6 +42,7 @@ The dedicated Interview Questions module is planned. The guided modules include 
 | Day 5 | [30 practice questions](05-CTEs/practice_questions.md) | [SQL solutions](05-CTEs/solutions.sql) |
 | Day 6 | [Practice questions](07-Data-Cleaning/practice_questions.md) | [SQL solutions](07-Data-Cleaning/solutions.sql) |
 | Day 7 | [10 independent exercises](08-Business-Case-Studies/practice_questions.md) | [SQL solutions](08-Business-Case-Studies/solutions.sql) |
+| Day 8 | [6 independent exercises](09-Interview-Questions/practice_questions.md) | [SQL solutions](09-Interview-Questions/solutions.sql) |
 
 </details>
 
@@ -54,6 +55,7 @@ The dedicated Interview Questions module is planned. The guided modules include 
 - [Day 4 interview questions](04-Window-Functions/interview_questions.md)
 - [Day 5 interview questions](05-CTEs/interview_questions.md)
 - [Day 7 interview questions](08-Business-Case-Studies/interview_questions.md)
+- [Day 8 interview questions](09-Interview-Questions/interview_questions.md)
 - [Browser flashcards and knowledge check](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/#interview)
 
 </details>
@@ -69,7 +71,11 @@ The dedicated Interview Questions module is planned. The guided modules include 
 | [Day 6 · Irish merchant payment performance](07-Data-Cleaning/business_case_study.md) | The synthetic feed produced €560.00 in approved volume, with 66.67% approval per decided attempt and 72.73% success per decided transaction. |
 | [Day 5 · Customer and product performance](05-CTEs/business_case_study.md) | Two registered customers exceeded the spend average. West led regional revenue at €340 of €655. |
 
-## Latest entry · 24 December 2026
+## Latest entry · 30 December 2026
+
+Day 8 covers interview-style debugging of retail reports through eight worked examples, six independent exercises and ten interview questions. The [independent assessment](09-Interview-Questions/final_assessment.md) is pending learner completion. [Day 8 module](09-Interview-Questions/)
+
+## Previous entry · 24 December 2026
 
 Day 6 covers payment data cleaning, replay handling, customer identification and KPI reconciliation. SQL Server Express executed 50 result queries. The independent assessment remains pending learner completion. [Day 6 learning journal](07-Data-Cleaning/learning_journal_2026-12-24.md) · [Verified outputs](07-Data-Cleaning/verified_outputs.md)
 
@@ -83,7 +89,7 @@ Day 3’s guided SQL passed all 55 batches on SQL Server Express. The dated jour
 
 ## Run the SQL
 
-- **In the browser.** The [learning lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) runs SQLite through sql.js and WebAssembly using the Day 3 retail dataset plus the Day 5 customer roster and employee hierarchy and the Day 6 synthetic payments feed. It stores challenge progress, quiz answers and theme preferences in your browser.
+- **In the browser.** The [learning lab](https://lokeshgajendran28-ship-it.github.io/sql-for-data-analytics/) runs SQLite through sql.js and WebAssembly using the Day 3 retail dataset plus the Day 5 customer roster and employee hierarchy the Day 6 synthetic payments feed and the Day 7 retail close data reused for Day 8. It stores challenge progress, quiz answers and theme preferences in your browser.
 - **In SQL Server Express.** Follow the setup instructions in the module you’re studying. In [Day 3](03-Aggregations/), run `setup.sql` and the worked scripts in the same SQL Server session, or use `validate.ps1` to compare results with the saved baseline.
 - **Dialect differences.** The lab uses SQLite’s `LIMIT` and `date(..., 'start of month')`. Run the repository’s T-SQL examples using `TOP`, `DATEFROMPARTS`, `ROLLUP` and `GROUPING SETS` in SQL Server.
 
